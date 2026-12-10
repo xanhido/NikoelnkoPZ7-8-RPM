@@ -1,0 +1,43 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Class="RestaurantAuth.Views.AuthoView">
+    <Border Background="White" CornerRadius="12" Padding="35"
+            HorizontalAlignment="Center" VerticalAlignment="Center"
+            BoxShadow="0 4 20 0 #20000000">
+        <StackPanel>
+            <TextBlock Text="Вход в систему ресторана" FontSize="20" FontWeight="Bold"
+                       HorizontalAlignment="Center" Margin="0,0,0,15" Foreground="#FF722F37"/>
+
+            <TextBlock Text="Логин сотрудника:"/>
+            <TextBox x:Name="tbLogin" PlaceholderText="Введите логин"/>
+
+            <TextBlock Text="Пароль:"/>
+            <TextBox x:Name="tbPassword" PasswordChar="*" PlaceholderText="Введите пароль"/>
+            <CheckBox x:Name="cbShowPassword" Content="Показать пароль" Margin="5,2,5,10"
+                      IsCheckedChanged="cbShowPassword_IsCheckedChanged"/>
+
+            <StackPanel x:Name="spCaptcha" IsVisible="False" Margin="0,5">
+                <StackPanel Orientation="Horizontal" VerticalAlignment="Center" Margin="5,0">
+                    <Border Background="#FFECECEC" CornerRadius="4" Padding="10,4">
+                        <TextBlock x:Name="tblCaptcha" FontSize="18" FontWeight="Bold"
+                                   TextDecorations="Strikethrough" LetterSpacing="3"/>
+                    </Border>
+                    <Button x:Name="btnRefreshCaptcha" Content="Обновить" Width="100" Height="34"
+                            Click="btnRefreshCaptcha_Click"/>
+                </StackPanel>
+                <TextBox x:Name="tbCaptcha" PlaceholderText="Введите код с картинки"/>
+            </StackPanel>
+
+            <TextBlock x:Name="tblError" Foreground="#FFD32F2F" TextWrapping="Wrap"
+                       MaxWidth="280" IsVisible="False" Margin="5,8"/>
+            <TextBlock x:Name="tblTimer" Foreground="#FFB71C1C" FontWeight="Bold"
+                       TextWrapping="Wrap" MaxWidth="280" IsVisible="False" Margin="5,8"/>
+
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,15,0,0">
+                <Button x:Name="btnEnterGuest" Content="Меню (Гость)" Background="#FF5D4037"
+                        Click="btnEnterGuest_Click"/>
+                <Button x:Name="btnEnter" Content="Войти" Click="btnEnter_Click"/>
+            </StackPanel>
+        </StackPanel>
+    </Border>
+</UserControl>

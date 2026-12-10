@@ -1,0 +1,38 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Class="RestaurantAuth.Views.MenuView">
+    <Grid RowDefinitions="Auto, *, Auto" Margin="25">
+
+        <Border Grid.Row="0" Background="White" CornerRadius="10" Padding="20"
+                BoxShadow="0 2 10 0 #15000000">
+            <Grid ColumnDefinitions="*, Auto">
+                <StackPanel Grid.Column="0" VerticalAlignment="Center">
+                    <TextBlock x:Name="tblGreeting" FontSize="22" FontWeight="Bold" Foreground="#FF722F37"/>
+                    <TextBlock x:Name="tblRole" FontSize="15" Foreground="#FF5D4037" Margin="5,4,5,0"/>
+                </StackPanel>
+
+                <Button Grid.Column="1" x:Name="btnLogout" Content="Выйти"
+                        Width="120" Height="40" Background="#FFB71C1C"
+                        Click="btnLogout_Click"/>
+            </Grid>
+        </Border>
+
+
+        <StackPanel Grid.Row="1" HorizontalAlignment="Center" VerticalAlignment="Center">
+            <TextBlock Text="Рабочая смена ресторана «Гурман» активна"
+                       FontSize="18" FontWeight="SemiBold" HorizontalAlignment="Center"/>
+            <TextBlock Text="Доступ к управлению заказами и меню открыт в рамках рабочего расписания."
+                       Foreground="Gray" HorizontalAlignment="Center" Margin="0,6,0,0"/>
+        </StackPanel>
+
+
+        <Border Grid.Row="2" Background="#FF4A1C24" CornerRadius="8" Padding="15,10">
+            <Grid ColumnDefinitions="*, *">
+                <TextBlock Grid.Column="0" x:Name="tblCurrentTime" Foreground="#FFF3E5AB"
+                           FontWeight="SemiBold" VerticalAlignment="Center"/>
+                <TextBlock Grid.Column="1" x:Name="tblCountdown" Foreground="White"
+                           FontWeight="Bold" HorizontalAlignment="Right" VerticalAlignment="Center"/>
+            </Grid>
+        </Border>
+    </Grid>
+</UserControl>

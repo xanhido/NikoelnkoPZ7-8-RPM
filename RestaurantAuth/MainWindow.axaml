@@ -1,0 +1,17 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="RestaurantAuth.MainWindow"
+        Title="ИС Ресторан «Гурман» — Авторизация"
+        Height="700" Width="960" MinHeight="650" MinWidth="900"
+        WindowStartupLocation="CenterScreen"
+        Background="#FFFDFBF7">
+    <Grid RowDefinitions="65, *">
+        <Grid Grid.Row="0" Background="#FF4A1C24">
+            <TextBlock Text="РЕСТОРАН «ГУРМАН»" Foreground="#FFF3E5AB"
+                       FontWeight="Bold" FontSize="20" VerticalAlignment="Center" Margin="25,0"/>
+            <Button x:Name="btnBack" Content="← Назад" HorizontalAlignment="Right"
+                    Width="110" Margin="0,0,20,0" IsVisible="False" Click="btnBack_Click"/>
+        </Grid>
+        <ContentControl x:Name="MainContent" Grid.Row="1"/>
+    </Grid>
+</Window>
