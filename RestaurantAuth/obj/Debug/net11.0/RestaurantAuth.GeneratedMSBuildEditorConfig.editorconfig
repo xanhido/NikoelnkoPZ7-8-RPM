@@ -8,32 +8,13 @@ build_property.AvaloniaNameGeneratorViewFileNamingStrategy = NamespaceAndClassNa
 build_property.AvaloniaNameGeneratorAttachDevTools = true
 build_property.AvaloniaPropertyGeneratorIsEnabled = true
 build_property.AvaloniaUseCompiledBindingsByDefault = true
-build_property.AvaloniaUseCompiledBindingsByDefault = true
-build_property.AvaloniaMainPackageVersion = 12.2.0
 build_property.AvaloniaMainPackageVersion = 12.2.0
 build_property.AvaloniaPreviewerNetCoreToolPath = /Users/a1234/.nuget/packages/avalonia/12.2.0/buildTransitive//../tools/net8.0/designer/Avalonia.Designer.HostApp.dll
 build_property.AvaloniaResourcePaths = /Users/a1234/Documents/projects/учеба/ивановМодулу/RestaurantAuth/App.axaml,/Users/a1234/Documents/projects/учеба/ивановМодулу/RestaurantAuth/MainWindow.axaml,/Users/a1234/Documents/projects/учеба/ивановМодулу/RestaurantAuth/Views/AuthoView.axaml,/Users/a1234/Documents/projects/учеба/ивановМодулу/RestaurantAuth/Views/MenuView.axaml
 build_property.TargetFramework = net11.0
 build_property.TargetFramework = net11.0
-build_property.TargetFramework = net11.0
 build_property.TargetFrameworkIdentifier = .NETCoreApp
 build_property.TargetFrameworkIdentifier = .NETCoreApp
-build_property.TargetFrameworkIdentifier = .NETCoreApp
-build_property.RuntimeIdentifier = 
-build_property.AppHostRuntimeIdentifier = osx-arm64
-build_property.DefaultAppHostRuntimeIdentifier = osx-arm64
-build_property.NETCoreSdkPortableRuntimeIdentifier = osx-arm64
-build_property.IsTestProject = 
-build_property.HasAvaloniaDiagnosticsSupport = true
-build_property._AvnB64ProjectAssetsFile = L1VzZXJzL2ExMjM0L0RvY3VtZW50cy9wcm9qZWN0cy/Rg9GH0LXQsdCwL9C40LLQsNC90L7QstCc0L7QtNGD0LvRgy9SZXN0YXVyYW50QXV0aC9vYmovcHJvamVjdC5hc3NldHMuanNvbg==
-build_property._AvnB64ProjectDepsFilePath = 
-build_property._AvnB64ProjectRuntimeConfigFilePath = 
-build_property._AvnB64IntermediateOutputPath = b2JqXERlYnVnL25ldDExLjAv
-build_property._AvnB64PublishDir = YmluXERlYnVnL25ldDExLjAvcHVibGlzaC8=
-build_property._AvnB64AvaloniaPreviewerNetCoreToolPath = L1VzZXJzL2ExMjM0Ly5udWdldC9wYWNrYWdlcy9hdmFsb25pYS8xMi4yLjAvYnVpbGRUcmFuc2l0aXZlLy8uLi90b29scy9uZXQ4LjAvZGVzaWduZXIvQXZhbG9uaWEuRGVzaWduZXIuSG9zdEFwcC5kbGw=
-build_property._AvnLicenseKeyProducts = 
-build_property._AvnHasLicenseKey = 
-build_property.AvaloniaUILicenseDisableTask = 
 build_property.TargetFrameworkVersion = v11.0
 build_property.TargetFrameworkVersion = v11.0
 build_property.TargetPlatformMinVersion = 

@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("RestaurantAuth")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+601636d3f957d48d3bd8007555e2f339eeb5e80b")]
 [assembly: System.Reflection.AssemblyProductAttribute("RestaurantAuth")]
 [assembly: System.Reflection.AssemblyTitleAttribute("RestaurantAuth")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
